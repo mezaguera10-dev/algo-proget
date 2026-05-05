@@ -1,0 +1,33 @@
+ALGORITHM algorithm_name
+VAR
+    nbc:INTEGER:=0
+    nbm:INTEGER:=1
+    nbv:INTEGER:=0 
+BEGIN
+ write("donner le caratere :")
+ read(c)
+  WHILE (c <>".") DO
+   IF (c <> " ") THEN
+    nbc:=nbc+1  
+   END_IF
+   else  
+    nbm:=nbm+1
+   END_IF
+   IF (c ∈ ["a","A","e","E","o","O","i","I","y","Y"]) THEN
+    nbv:=nbv+1
+   END_IF
+ 
+
+  write("donner le caratere :")
+  read(c)
+  END_WHILE
+  write("le nombre de caracter : ",nbc)
+  write("le nombre de mots : ",nbm)
+  write("le nombre de voyelle :",nbv)
+END
+
+
+c:="b"
+nbc=1
+
+c:=" "
